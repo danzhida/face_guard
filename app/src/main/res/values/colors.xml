@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 深色相机风格的基础色板：背景越深，预览与识别框越突出 -->
+    <color name="fg_bg">#FF0B0F14</color>
+    <color name="fg_surface">#FF131A22</color>
+    <color name="fg_surface_2">#FF1C2530</color>
+    <color name="fg_accent">#FF35D0BA</color>
+    <color name="fg_on_accent">#FF06201C</color>
+    <color name="fg_text">#FFE9EEF4</color>
+    <color name="fg_text_dim">#FF93A2B4</color>
+    <color name="fg_ok">#FF3DDC84</color>
+    <color name="fg_warn">#FFFFB020</color>
+    <color name="fg_err">#FFFF5A5F</color>
+    <color name="fg_outline">#FF2A3543</color>
+</resources>

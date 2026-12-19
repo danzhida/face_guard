@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!--
+      Material 3 深色主题。来自 com.google.android.material:material 这个库，
+      由 Gradle 从 Maven 仓库（google() / 阿里云镜像）下载。
+      Android Studio 只是 IDE，Theme.Material3 这些样式是库里的资源，不是 Studio 自带的。
+    -->
+    <style name="Theme.FaceGuard" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowBackground">@color/fg_bg</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@color/fg_bg</item>
+
+        <item name="colorPrimary">@color/fg_accent</item>
+        <item name="colorOnPrimary">@color/fg_on_accent</item>
+        <item name="colorPrimaryContainer">@color/fg_surface_2</item>
+        <item name="colorSecondary">@color/fg_accent</item>
+        <item name="colorSurface">@color/fg_surface</item>
+        <item name="colorSurfaceVariant">@color/fg_surface_2</item>
+        <item name="colorOnSurface">@color/fg_text</item>
+        <item name="colorOnSurfaceVariant">@color/fg_text_dim</item>
+        <item name="colorOutline">@color/fg_outline</item>
+        <item name="colorError">@color/fg_err</item>
+
+        <item name="android:colorBackground">@color/fg_bg</item>
+        <item name="android:textColorPrimary">@color/fg_text</item>
+        <item name="android:textColorSecondary">@color/fg_text_dim</item>
+    </style>
+
+</resources>
