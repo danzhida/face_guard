@@ -21,5 +21,6 @@ dependencyResolutionManagement {
 }
 
 rootProject.name = "faceguard"
+include(":app")
 include(":ipc")
 include(":engine")
